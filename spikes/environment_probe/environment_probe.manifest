@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "SPEC 14.3 / 14.10 probe: which Hubs the API sees, and what the add-in's start-up can rely on"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

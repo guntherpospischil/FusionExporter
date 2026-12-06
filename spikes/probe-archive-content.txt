@@ -1,0 +1,20 @@
+SPEC 14.1 residual -- archive content probe
+
+Folder: D:/dev/FusionExporter/spikes
+
+  measure                   visible    invisible
+  ------------------------------------------------------------
+  components                      1            1  same
+  occurrences                     0            0  same
+  bodies                          4            4  same
+  solid_bodies                    4            4  same
+  timeline_features              39           39  same
+  volume_cm3              42.982473    42.982473  same
+  area_cm2               160.041594   160.041594  same
+  appearance count                1            1  same
+    appearances: ABS (White)
+
+VERDICT: the two archives reconstruct the same model.
+
+SPEC 14.1 is closed: invisible export is safe, and the size
+difference between the archives is viewport cache only.

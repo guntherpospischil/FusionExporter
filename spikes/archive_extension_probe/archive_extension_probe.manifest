@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "SPEC 14.2 probe: does the Fusion Archive exporter append its own extension?"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

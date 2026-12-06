@@ -1,0 +1,11 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "addin",
+    "author": "",
+    "description": {
+        "": "Export Fusion Projects to a local folder as Fusion Archives and STEP files"
+    },
+    "supportedOS": "windows",
+    "editEnabled": true,
+    "runOnStartup": true
+}

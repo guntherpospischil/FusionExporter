@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "M1 walking skeleton: export one Fusion Project and measure what it costs"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

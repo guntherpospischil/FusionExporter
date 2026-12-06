@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "SPEC 14.1 probe: does export work on an invisibly-opened document?"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

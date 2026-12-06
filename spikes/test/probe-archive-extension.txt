@@ -1,0 +1,23 @@
+SPEC §14.2 — archive extension probe
+
+Design: Untitled
+Output: D:/dev/FusionExporter/spikes/test
+
+requested                    call returned          actually appeared
+------------------------------------------------------------------------------
+probe-archive.f3d            True                   probe-archive.f3d
+probe-archive.f3z            True                   probe-archive.f3z.f3d
+probe-archive-noext          True                   probe-archive-noext.f3d
+probe-step.step              True                   probe-step.step
+probe-step.stp               True                   probe-step.stp
+probe-step-noext             True                   probe-step-noext.stp
+
+VERDICT: the exporter appends its own extension.
+
+Consequences for the spec:
+  - §8.5: build every output path WITHOUT an extension and let the
+    exporter add it.
+  - §7.6: verification must look for the appended name, not the
+    requested one.
+
+SPEC §3.8 — no disagreement observed between the return value and the filesystem in this run. That is not a refutation; it is one sample.

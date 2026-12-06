@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local export targets from trial runs: real Designs, gigabytes
+/testexport*/
+
+# Claude Code's per-machine settings
+.claude/settings.local.json

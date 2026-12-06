@@ -1,0 +1,15 @@
+SPEC 14.3 / 14.10 -- environment probe
+
+Fusion version:       '2707.1.23'
+isStartupComplete:    True
+signed in:            True
+isOffLine:            False
+
+Hub types this API knows: PersonalHubType=0, TeamHubType=1
+
+Hubs returned by app.data.dataHubs:
+  3DPrintingAquarium                       type TeamHubType (1)              projects 38     id ...l3ZWIx
+
+Now compare with the Hubs listed at the top of the Data Panel.
+Any Hub there but missing above is invisible to the exporter
+(answers SPEC 14.3). Note which, and what kind of Hub it is.

@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "SPEC 14.1 residual: do the visible and invisible archives reconstruct the same model?"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

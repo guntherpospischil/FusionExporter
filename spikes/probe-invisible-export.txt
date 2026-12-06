@@ -1,0 +1,19 @@
+SPEC §14.1 — invisible export probe
+
+Design: IPhoneHolderForMicStands
+Output: D:/dev/FusionExporter/spikes
+
+--- f3d ---
+  visible   call returned: True
+  visible   on disk:       {'exists': True, 'path': 'D:/dev/FusionExporter/spikes\\visible.f3d', 'size': 336610}
+  invisible call returned: True
+  invisible on disk:       {'exists': True, 'path': 'D:/dev/FusionExporter/spikes\\invisible.f3d', 'size': 254590}
+  verdict: DIFFERS — sizes differ by 24.4%: visible 336610 bytes vs invisible 254590 bytes
+
+--- step ---
+  visible   call returned: True
+  visible   on disk:       {'exists': True, 'path': 'D:/dev/FusionExporter/spikes\\visible.step', 'size': 221450, 'entities': {'MANIFOLD_SOLID_BREP': 1, 'ADVANCED_FACE': 39, 'CARTESIAN_POINT': 1786}}
+  invisible call returned: True
+  invisible on disk:       {'exists': True, 'path': 'D:/dev/FusionExporter/spikes\\invisible.step', 'size': 221452, 'entities': {'MANIFOLD_SOLID_BREP': 1, 'ADVANCED_FACE': 39, 'CARTESIAN_POINT': 1786}}
+  verdict: WORKS — the invisible export matches the visible one
+
